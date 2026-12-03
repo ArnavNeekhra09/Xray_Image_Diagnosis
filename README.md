@@ -45,7 +45,7 @@ RSNA classification Data Set Link -> https://www.kaggle.com/datasets/paultimothy
 Open-I Data Set Link -> https://openi.nlm.nih.gov/faq?download=true
 
 ## Results
-![alt text](image-1.png)
+![AUC-ROC curve](image-1.png)
 
 ## Disclaimer
 This project is for learning and research only. It is not a medical device and must not be used for real medical diagnosis.
